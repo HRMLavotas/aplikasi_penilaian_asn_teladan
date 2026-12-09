@@ -1,3 +1,3 @@
-# Routing SPA: aplikasi memakai BrowserRouter, sehingga path seperti
-# /asesmen/123 harus dilayani oleh index.html.
-/*    /index.html   200
+# Aplikasi Asesmen kini menjadi modul di dalam portal SIPANDAI (satu origin,
+# satu akun, satu sesi). Domain lama diarahkan ke modul /asesmen.
+/*    https://sipandai-lavotas.pages.dev/asesmen/:splat   301
