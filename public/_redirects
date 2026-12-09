@@ -1,0 +1,3 @@
+# Routing SPA: aplikasi memakai BrowserRouter, sehingga path seperti
+# /asesmen/123 harus dilayani oleh index.html.
+/*    /index.html   200
